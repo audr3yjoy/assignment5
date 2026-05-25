@@ -1,0 +1,99 @@
+ body {
+            background-color: rgb(140, 167, 190);
+        }
+
+        ul {
+            text-align: center;
+            display: flex;
+            justify-content: space-around;
+            padding-left: 0;
+        }
+
+        li {
+            display: inline-block;
+            width: 20%;
+            color: rgb(178, 182, 230);
+            border: 2px solid rgb(15, 59, 88);
+            line-height: 3em;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        a {
+            color: rgb(6, 43, 71);
+            text-decoration: none;
+            display: block;
+        }
+
+        .younginfographic {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+            margin: 50px;
+            color: rgb(6, 43, 71);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .oldinfographic {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+            margin: 50px;
+            color: rgb(6, 43, 71);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+            margin: 50px;
+            color: rgb(6, 43, 71);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .younginfographic p {
+            font-family: cursive;
+        }
+
+
+        .oldinfographic p {
+            font-family: cursive;
+        }
+
+        .stuff img {
+            margin-top: 2%;
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .stuff h4 {
+            text-align: center;
+            gap: 100px;
+            margin: 50px;
+            color: rgb(6, 43, 71);
+            font-family: cursive;
+        }
+
+        .bottomtext {
+            text-align: center;
+            gap: 100px;
+            margin: 50px;
+            color: rgb(6, 43, 71);
+            font-family: cursive;
+        }
+
+        .bottomphotos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+        }
+
+        footer h2 {
+            text-align: center;
+            gap: 100px;
+            margin: 50px;
+            color: rgb(6, 43, 71);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
